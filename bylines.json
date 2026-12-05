@@ -1,16 +1,23 @@
 {
   "source": "https://www.theblock.co/author/zack-abrams/",
-  "via": "rss",
-  "fetched_at": "2026-12-05T17:10:15Z",
+  "via": "reader",
+  "fetched_at": "2026-12-05T23:14:27Z",
   "items": [
     {
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+    },
+    {
       "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-      "date": "2026-12-05"
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
     },
     {
       "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
       "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626"
+    },
+    {
+      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
     },
     {
       "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
@@ -25,18 +32,8 @@
       "url": "https://www.theblock.co/news/defi/2026-11-21-cyber-investigating-suspected-1-million-bridge-exploit-as-upbit-bithumb-freeze-transfers-444810"
     },
     {
-      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
-      "date": "2026-11-29"
-    },
-    {
       "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
       "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
-      "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
       "date": "2026-11-28"
     }
   ]
