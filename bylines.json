@@ -1,8 +1,13 @@
 {
   "source": "https://www.theblock.co/author/zack-abrams/",
-  "via": "reader",
-  "fetched_at": "2026-12-05T07:39:48Z",
+  "via": "rss",
+  "fetched_at": "2026-12-05T17:10:15Z",
   "items": [
+    {
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "date": "2026-12-05"
+    },
     {
       "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
       "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626"
@@ -33,10 +38,6 @@
       "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
       "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
       "date": "2026-11-28"
-    },
-    {
-      "title": "CZ denies Binance sold crypto as Bitcoin bounces from four-month low near $62,000",
-      "url": "https://www.theblock.co/news/markets/2026-11-15-cz-denies-binance-sold-crypto-as-bitcoin-bounces-from-four-month-low-near-62000-440807"
     }
   ]
 }
