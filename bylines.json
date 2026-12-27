@@ -1,16 +1,8 @@
 {
   "source": "https://www.theblock.co/author/zack-abrams/",
   "via": "reader",
-  "fetched_at": "2026-12-27T08:46:46Z",
+  "fetched_at": "2026-12-27T16:08:02Z",
   "items": [
-    {
-      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
-    },
-    {
-      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
-    },
     {
       "title": "North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion: WSJ",
       "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
@@ -18,6 +10,14 @@
     {
       "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
       "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+    },
+    {
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+    },
+    {
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
     },
     {
       "title": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority'",
