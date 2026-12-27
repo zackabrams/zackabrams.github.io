@@ -1,8 +1,16 @@
 {
   "source": "https://www.theblock.co/author/zack-abrams/",
   "via": "reader",
-  "fetched_at": "2026-12-27T16:08:02Z",
+  "fetched_at": "2026-12-27T20:39:15Z",
   "items": [
+    {
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+    },
+    {
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
+      "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+    },
     {
       "title": "North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion: WSJ",
       "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
@@ -10,10 +18,6 @@
     {
       "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
       "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
-    },
-    {
-      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
     },
     {
       "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
@@ -30,10 +34,6 @@
     {
       "title": "UAE 'spy sheikh' gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
       "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"
-    },
-    {
-      "title": "ONDO drops 14% as late founder's mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
     }
   ]
 }
