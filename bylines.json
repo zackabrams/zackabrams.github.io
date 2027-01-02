@@ -1,8 +1,13 @@
 {
   "source": "https://www.theblock.co/author/zack-abrams/",
-  "via": "reader",
-  "fetched_at": "2026-12-28T06:28:47Z",
+  "via": "rss",
+  "fetched_at": "2027-01-02T06:02:01Z",
   "items": [
+    {
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+      "date": "2026-12-30"
+    },
     {
       "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
@@ -30,11 +35,6 @@
     {
       "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
       "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
-    },
-    {
-      "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-      "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-      "date": "2026-12-26"
     }
   ]
 }
